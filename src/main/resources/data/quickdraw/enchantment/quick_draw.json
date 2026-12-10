@@ -1,0 +1,10 @@
+{
+  "description": { "translate": "enchantment.quickdraw.quick_draw" },
+  "supported_items": "#minecraft:enchantable/bow",
+  "weight": 5,
+  "max_level": 3,
+  "min_cost": { "base": 10, "per_level_above_first": 9 },
+  "max_cost": { "base": 40, "per_level_above_first": 9 },
+  "anvil_cost": 4,
+  "slots": ["mainhand"]
+}

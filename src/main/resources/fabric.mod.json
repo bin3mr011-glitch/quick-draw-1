@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "quickdraw",
+  "version": "${version}",
+  "name": "Quick Draw",
+  "description": "Adds the Quick Draw enchantment (I-III) that makes bows draw faster.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.quickdraw.QuickDraw"] },
+  "mixins": ["quickdraw.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
